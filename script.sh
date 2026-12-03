@@ -53,7 +53,7 @@ install() {
 	tmp2sys etc/subuid
 	tmp2sys etc/subgid
 	tmp2sys etc/containers/networks --delete
-	tmp2sys etc/containers/containers.conf
+	tmp2sys etc/containers/containers.conf.d --delete
 	tmp2sys etc/NetworkManager/system-connections --delete
 	tmp2sys etc/containers/systemd --delete
 	tmp2sys etc/systemd/resolved.conf
