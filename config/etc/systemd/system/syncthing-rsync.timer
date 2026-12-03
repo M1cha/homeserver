@@ -2,7 +2,7 @@
 Description=Starts rsync regularly in case inotify missed changes
 
 [Timer]
-OnCalendar=daily
+OnCalendar=*-*-* 01:00:00 Europe/Berlin
 RandomizedDelaySec=900
 Persistent=true
 

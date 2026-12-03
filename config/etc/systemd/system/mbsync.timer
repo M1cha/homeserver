@@ -2,7 +2,7 @@
 Description=Starts mbsync backup
 
 [Timer]
-OnCalendar=daily
+OnCalendar=*-*-* 01:00:00 Europe/Berlin
 RandomizedDelaySec=900
 Persistent=true
 
