@@ -1,0 +1,15 @@
+[Unit]
+Description=Dovecot
+After=network.target
+
+[Container]
+ContainerName=dovecot
+Image=docker.io/dovecot/dovecot:latest-root
+AutoUpdate=registry
+Network=brvirt:host_interface_name=veth_dovecot
+DNS=none
+Volume=/usr/local/share/dovecot/dovecot.conf:/etc/dovecot/conf.d/homeserver.conf:ro,idmap,z
+Volume=mbsync:/run/media/mbsync:O,idmap=uids=@0-1000-1;gids=@0-1000-1
+Secret=dovecot_https_cert,target=/etc/dovecot/ssl/tls.crt
+Secret=dovecot_https_key,target=/etc/dovecot/ssl/tls.key
+Secret=dovecot_password,type=env,target=USER_PASSWORD
