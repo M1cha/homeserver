@@ -1,6 +1,0 @@
-#!/bin/sh
-
-set -euo pipefail
-
-source ../common/has_updates-alpine
-echo "0"
