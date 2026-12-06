@@ -2,6 +2,8 @@
 
 set -euo pipefail
 
+trap 'echo "Stop requested." >&2; exit 0' TERM
+
 publish() {
     mosquitto_pub \
         -h emqx \
@@ -23,5 +25,6 @@ while :; do
         echo "request failed: $exit_code" >&2
     fi
 
-    sleep 1m
+    sleep 30
+    sleep 30
 done

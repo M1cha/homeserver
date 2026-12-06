@@ -14,11 +14,13 @@ Volume=/usr/local/share/linzenich-workload/user-init:/user-init:ro,idmap,z
 Volume=/usr/local/share/ca-mqtt.pem:/etc/ssl/mqtt-ca.crt:ro
 Secret=linzenich_workload_mqtt_cert
 Secret=linzenich_workload_mqtt_key
+StopTimeout=40
 
 [Service]
 Restart=always
 RestartMode=direct
 RestartSec=10
+TimeoutStopSec=60
 
 [Install]
 WantedBy=multi-user.target
