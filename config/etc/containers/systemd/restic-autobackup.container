@@ -33,7 +33,6 @@ Volume=gitmirror:/run/media/data/gitmirror:ro,idmap,z
 Volume=homeassistant_config:/run/media/data/homeassistant_config:ro,idmap,z
 Volume=immich_database:/run/media/data/immich_database:ro,idmap
 Volume=mbsync:/run/media/data/mbsync:idmap,z
-Volume=music:/run/media/data/music:ro,idmap,z
 Volume=photo_backups:/run/media/data/photo_backups:ro,idmap,z
 Volume=synced_photos:/run/media/data/synced_photos:ro,idmap,z
 Volume=syncthing:/run/media/data/syncthing:ro,idmap,z

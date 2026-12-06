@@ -11,7 +11,7 @@ DNS=none
 Volume=/usr/local/share/resolv-inet.conf:/etc/resolv.conf:ro,idmap,z
 Volume=jellyfin_config:/config:idmap,z
 Volume=jellyfin_cache:/cache:idmap,z
-Volume=music:/media/music:ro,idmap,z
+Volume=/run/media/archive/music:/media/music:ro,idmap,z
 
 [Service]
 Restart=always
