@@ -15,4 +15,4 @@ Exec=rclone sync --metadata googledrive: /run/media/backup
 Volume=googledrive_backup:/run/config:idmap,z
 
 # backup destination
-Volume=/run/media/archive/googledrive:/run/media/backup:idmap,z
+Volume=/run/media/archive/backups/googledrive:/run/media/backup:idmap,z
