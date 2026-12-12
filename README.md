@@ -72,6 +72,17 @@ The gotify client needs this.
 update-ca-trust
 ```
 
+### Create containers user
+
+Source: https://github.com/podman-container-tools/podman/blob/cde3c3fc285e60cd53b4766a69eab5e1be8904c2/troubleshooting.md?plain=1#L1478
+
+```bash
+useradd --comment "Helper user to reserve subuids and subgids for Podman" \
+        --no-create-home \
+        --shell /usr/sbin/nologin \
+        containers
+```
+
 ### Update
 
 ```bash
