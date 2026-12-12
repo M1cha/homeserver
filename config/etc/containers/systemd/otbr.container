@@ -1,6 +1,6 @@
 [Unit]
 Description=OpenThread Border Router
-After=dev-serial-by\x2did-usb\x2dNordic_Semiconductor_ASA_OpenThread_CoProcessor_3804D0A373C4BD19\x2dif00.device network.target
+After=dev-serial-by\x2did-usb\x2dZephyr_Project_OpenThread_CoProcessor_NRF_3804D0A373C4BD19\x2dif00.device network.target
 
 [Container]
 ContainerName=otbr
@@ -11,7 +11,7 @@ AddCapability=NET_ADMIN,NET_RAW
 Sysctl=net.ipv6.conf.all.forwarding=1
 Sysctl=net.ipv6.conf.all.accept_ra=2
 AddDevice=/dev/net/tun:/dev/net/tun
-AddDevice=/dev/serial/by-id/usb-Nordic_Semiconductor_ASA_OpenThread_CoProcessor_3804D0A373C4BD19-if00:/dev/serial/by-id/usb-Nordic_Semiconductor_ASA_OpenThread_CoProcessor_3804D0A373C4BD19-if00:rw
+AddDevice=/dev/serial/by-id/usb-Zephyr_Project_OpenThread_CoProcessor_NRF_3804D0A373C4BD19-if00:/dev/serial/by-id/usb-Zephyr_Project_OpenThread_CoProcessor_NRF_3804D0A373C4BD19-if00:rw
 Volume=otbr_data:/var/lib/thread:idmap,z
 Volume=/usr/local/share/otbr:/run/media/config:ro,idmap,z
 Entrypoint=/run/media/config/run
