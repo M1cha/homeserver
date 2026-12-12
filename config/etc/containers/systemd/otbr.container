@@ -20,7 +20,7 @@ HealthOnFailure=kill
 
 [Service]
 Restart=always
-RestartSec=10
+RestartSec=60
 LogNamespace=volatile
 
 [Install]
