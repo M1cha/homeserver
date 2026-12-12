@@ -135,3 +135,11 @@ GitHub repositories.
 
 - restic-backup-1
 - gitmirror
+
+### uosserver
+
+- Stop the container: `systemctl stop uosserver`
+- Update the image: `systemctl start uosserver-image-update`
+- Update APP_VERSION in uosserver-update and uosserver.container.
+- `uosserver-update`
+- `systemctl start uosserver`
