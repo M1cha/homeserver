@@ -130,7 +130,7 @@ These are images I build locally, which fix base image or source code versions.
 
 ### Manual code and image update
 
-The are tools I maintain myself and need to be updated and built on their
+These are tools I maintain myself and need to be updated and built on their
 GitHub repositories.
 
 - restic-backup-1
